@@ -1,5 +1,11 @@
 # SpaceX Launch Site Location Analysis with Folium
 
+> **This repository has moved.** It is now stage `06-launch-site-maps` of the combined project, with its full commit history:
+> **[spacex-falcon9-landing-prediction/06-launch-site-maps](https://github.com/Slimjoey56/spacex-falcon9-landing-prediction/tree/main/06-launch-site-maps)**
+>
+> This copy is archived and will not be updated.
+
+
 **Interactive maps of where SpaceX launches from, which sites succeed most, and how close each site is to coastlines, highways, railways and cities.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
